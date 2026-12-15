@@ -1,0 +1,14 @@
+{
+ "schema": 1,
+ "versions": [
+  {
+   "version": "5ca6abe6264817d7",
+   "path": "indexes/iwl-index-5ca6abe6264817d7.json",
+   "sha256": "5ca6abe6264817d7d68d7f1834e360930a8c1adcf7a4d7764899ef9673969e3e",
+   "count": 178,
+   "bytes": 92082,
+   "generatedAt": "2026-12-10T07:45:12+09:00",
+   "addedAt": "2026-12-10T18:07:01+09:00"
+  }
+ ]
+}
